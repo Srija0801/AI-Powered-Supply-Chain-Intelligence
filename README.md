@@ -8,7 +8,7 @@
 
 <p align="center">
 
-[ Live Dashboard](https://srija0801-ai-powered-supply-chain-intellige-dashboardapp-wwckg0.streamlit.app/) · [💻 GitHub Repository](https://github.com/Srija0801/AI-Powered-Supply-Chain-Intelligence)
+[ Live Dashboard](https://srija0801-ai-powered-supply-chain-intellige-dashboardapp-wwckg0.streamlit.app/) · [ GitHub Repository](https://github.com/Srija0801/AI-Powered-Supply-Chain-Intelligence)
 
 </p>
 
@@ -103,7 +103,7 @@ Rolling-origin validation evaluates forecasting performance across multiple hist
 
 **Evaluation scope:** The experiments use 300 sampled product-store series. The evaluation folds were also used for early stopping, so these results should not be interpreted as performance on a completely untouched test set.
 
-## 📦 Inventory Optimization
+##  Inventory Optimization
 
 The inventory optimization module compares two approaches:
 
@@ -253,7 +253,7 @@ https://srija0801-ai-powered-supply-chain-intellige-dashboardapp-wwckg0.streamli
 
 https://github.com/Srija0801/AI-Powered-Supply-Chain-Intelligence
 
-## ⚠️ Limitations
+##  Limitations
 
 - Model experiments and rolling-origin evaluation currently cover 300 sampled product-store series rather than the complete dataset.
 - Rolling-origin evaluation folds were used for early stopping.
