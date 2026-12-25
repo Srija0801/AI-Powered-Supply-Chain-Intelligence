@@ -1,0 +1,4 @@
+metric,historical_policy,forecast_driven_policy,difference
+Total reorder point,3829.0,4042.0,213.0
+Potential stockout combinations,23.0,21.0,-2.0
+Potential demand coverage (%),92.33333333333333,93.0,0.6666666666666714

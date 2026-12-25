@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment and secrets
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.tmp
+*.log
+*.wal
+
+# Local datasets and databases
+data/
+*.duckdb
+*.duckdb.*
+
+# Deployment data is intentionally included
+!deployment_data/
+!deployment_data/*.csv
+!deployment_data/*.parquet
+
+# Model files
+*.pkl
+*.joblib
